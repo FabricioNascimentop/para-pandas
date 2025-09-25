@@ -11,7 +11,11 @@ dependencies = [
 ]
 
 [tool.poetry]
-packages = [{include = "para_pandas", from = "src"}]
+packages = [{include = "app", from = "src"}]
+
+[tool.poetry.scripts]
+dev = "app.dev:run"
+
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
